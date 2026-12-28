@@ -4,20 +4,26 @@
 
 Mapa do BeamNG.drive inspirowana polską wsią: droga krajowa, małe miejscowości, pola, aleje drzew i od czasu do czasu pas do wyprzedzania. Miejscowości są zmyślone.
 
-![Wjazd do Brzozówki](zrzuty/01.jpg)
+![Polska Krajówka](zrzuty/baner.jpg)
 
 | | |
 |---|---|
-| ![Długa prosta](zrzuty/02.jpg) | ![Stacja paliw](zrzuty/03.jpg) |
-| ![Pas do wyprzedzania](zrzuty/04.jpg) | ![Mapa pod klawiszem M](zrzuty/06.jpg) |
+| ![Wjazd do Brzozówki](zrzuty/02_wies_brzozowka.jpg) | ![Stara Wieś](zrzuty/04_wies_stara_wies.jpg) |
+| ![Dojazd do mostu na Olszance](zrzuty/05_most_olszanka.jpg) | ![Przejazd kolejowy](zrzuty/06_przejazd_kolejowy.jpg) |
+| ![Stacja paliw](zrzuty/07_stacja_paliw.jpg) | ![Rynek w Krzemianowie](zrzuty/08_krzemianowo_rynek.jpg) |
+| ![Pas do wyprzedzania](zrzuty/03_krajowka_wyprzedzanie.jpg) | ![Krzemianowo nocą](zrzuty/09_noc_krzemianowo.jpg) |
 
 ## Co jest na mapie
 
 - teren 16 × 16 km
 - pętla drogi krajowej nr 99 o długości ok. 104 km, czyli ponad godzina jazdy z ograniczeniami prędkości
 - 12 odcinków z pasem do wyprzedzania
-- 15 wsi, 15 dróg powiatowych i drogi gruntowe
-- stacje paliw, na których da się zatankować, oraz punkty ładowania elektryków
+- 15 wsi, 16 dróg powiatowych i drogi gruntowe
+- Krzemianowo: małe miasteczko przy krajówce, z rynkiem, ratuszem i rondem
+- rzeka z dwoma mostami na krajówce
+- tory ze stacją i pięcioma przejazdami kolejowymi (pociągi nie jeżdżą)
+- nocą świecą latarnie, stacje paliw i okna domów
+- 12 stacji paliw, na których da się zatankować, i 23 punkty ładowania elektryków
 - duża stacja z warsztatem, do którego można wjechać
 - ruch drogowy i zaparkowane auta (z ruchu wbudowanego w grę)
 - mapa pod klawiszem M z nazwami wsi, stacjami i ładowarkami
@@ -59,8 +65,12 @@ A BeamNG.drive map inspired by the Polish countryside: a two-lane national road,
 - 16 × 16 km terrain
 - a loop of national road 99, about 104 km long: over an hour of driving at the speed limits
 - 12 sections with an overtaking lane
-- 15 villages, 15 county roads and dirt tracks
-- petrol stations with working refuelling, plus EV charging points
+- 15 villages, 16 county roads and dirt tracks
+- Krzemianowo: a small town on the national road, with a market square, town hall and roundabout
+- a river with two bridges on the national road
+- a railway with a station and five level crossings (no moving trains)
+- street lights, petrol stations and house windows light up at night
+- 12 petrol stations with working refuelling and 23 EV charging points
 - a large station with a drive-in workshop
 - traffic and parked cars (using the game's built-in traffic)
 - a custom map on the M key with villages, stations and chargers
