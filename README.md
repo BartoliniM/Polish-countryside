@@ -44,7 +44,7 @@ Zgłoś je w zakładce **Issues**. Dołącz zrzut ekranu i nazwę najbliższej w
 
 ## Autor
 
-**Bartolini**. Modele i tekstury przygotowano specjalnie dla niej, a część roślinności i materiałów pochodzi z zasobów gry, do których mapa tylko się odwołuje.
+**Bartolini**. Modele i tekstury przygotowano specjalnie dla tej mapy, a część roślinności i materiałów pochodzi z zasobów gry, do których tylko się ona odwołuje.
 
 Nieoficjalny mod, niezwiązany z BeamNG GmbH. BeamNG.drive® jest zastrzeżonym znakiem towarowym BeamNG GmbH.
 
