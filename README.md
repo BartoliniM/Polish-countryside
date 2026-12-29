@@ -12,6 +12,7 @@ Mapa do BeamNG.drive inspirowana polską wsią: droga krajowa, małe miejscowoś
 | ![Dojazd do mostu na Olszance](zrzuty/05_most_olszanka.jpg) | ![Przejazd kolejowy](zrzuty/06_przejazd_kolejowy.jpg) |
 | ![Stacja paliw](zrzuty/07_stacja_paliw.jpg) | ![Rynek w Krzemianowie](zrzuty/08_krzemianowo_rynek.jpg) |
 | ![Pas do wyprzedzania](zrzuty/03_krajowka_wyprzedzanie.jpg) | ![Krzemianowo nocą](zrzuty/09_noc_krzemianowo.jpg) |
+| ![Rondo w Krzemianowie](zrzuty/11_krzemianowo_rondo.jpg) | ![Aleja dębów](zrzuty/01_krajowka_aleja_debow.jpg) |
 
 ## Co jest na mapie
 
@@ -43,6 +44,14 @@ Aktualizacja: podmień stary plik na nowy.
 - Zaparkowane auta pojawiają się razem z ruchem drogowym, domyślnie 5 naraz w pobliżu gracza.
 - Auta sterowane przez grę nie zjeżdżają na stacje.
 - Mapa nie była sprawdzana z innymi modami ruchu drogowego.
+
+## Zmiany w wersji 4.1
+
+- szersze rondo i wjazdy w Krzemianowie, przejedzie także ciężarówka z naczepą
+- trawa nie wyrasta już na jezdniach, chodnikach, placach i zjazdach
+- uzupełnione brakujące kawałki asfaltu, chodników i płotów
+- dojazdy do bloków i kościoła w Krzemianowie
+- poprawione wjazdy na stacje, znaki, latarnie i linie na odcinkach z pasem do wyprzedzania
 
 ## Błędy i pomysły
 
@@ -90,6 +99,14 @@ To update, replace the old file with the new one.
 - Parked cars spawn together with traffic, 5 at a time near the player by default.
 - AI traffic does not pull into petrol stations.
 - Not tested with other traffic mods.
+
+## Changes in 4.1
+
+- wider roundabout and approaches in Krzemianowo, now suitable for articulated trucks
+- grass no longer grows through roads, pavements, squares and driveways
+- missing pieces of asphalt, pavement and fencing filled in
+- access to the apartment blocks and church in Krzemianowo
+- fixed petrol station entrances, signs, street lights and lines on overtaking sections
 
 ## Bugs and ideas
 
