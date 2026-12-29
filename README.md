@@ -13,6 +13,7 @@ Mapa do BeamNG.drive inspirowana polską wsią: droga krajowa, małe miejscowoś
 | ![Stacja paliw](zrzuty/07_stacja_paliw.jpg) | ![Rynek w Krzemianowie](zrzuty/08_krzemianowo_rynek.jpg) |
 | ![Pas do wyprzedzania](zrzuty/03_krajowka_wyprzedzanie.jpg) | ![Krzemianowo nocą](zrzuty/09_noc_krzemianowo.jpg) |
 | ![Rondo w Krzemianowie](zrzuty/11_krzemianowo_rondo.jpg) | ![Aleja dębów](zrzuty/01_krajowka_aleja_debow.jpg) |
+| ![Fotoradar przy wjeździe do wsi](zrzuty/12_fotoradar.jpg) | ![Odcinkowy pomiar prędkości](zrzuty/13_odcinkowy_pomiar.jpg) |
 
 ## Co jest na mapie
 
@@ -29,6 +30,8 @@ Mapa do BeamNG.drive inspirowana polską wsią: droga krajowa, małe miejscowoś
 - ruch drogowy i zaparkowane auta (z ruchu wbudowanego w grę)
 - mapa pod klawiszem M z nazwami wsi, stacjami i ładowarkami
 - oznakowanie w polskim stylu
+- 6 działających fotoradarów i 2 odcinkowe pomiary prędkości
+- przydrożne stragany, bary, reklamy i roboty drogowe
 
 ## Instalacja
 
@@ -45,13 +48,13 @@ Aktualizacja: podmień stary plik na nowy.
 - Auta sterowane przez grę nie zjeżdżają na stacje.
 - Mapa nie była sprawdzana z innymi modami ruchu drogowego.
 
-## Zmiany w wersji 4.1
+## Zmiany w wersji 4.2
 
-- szersze rondo i wjazdy w Krzemianowie, przejedzie także ciężarówka z naczepą
-- trawa nie wyrasta już na jezdniach, chodnikach, placach i zjazdach
-- uzupełnione brakujące kawałki asfaltu, chodników i płotów
-- dojazdy do bloków i kościoła w Krzemianowie
-- poprawione wjazdy na stacje, znaki, latarnie i linie na odcinkach z pasem do wyprzedzania
+- 6 fotoradarów we wsiach, każdy łapie w jednym kierunku i ma wcześniej znak ostrzegawczy
+- 2 odcinkowe pomiary prędkości (limit 90), działają w obie strony i pokazują średnią prędkość
+- słupki ostrzegawcze przed przejazdami kolejowymi
+- stragany z owocami, przydrożne bary, przyczepy i banery reklamowe
+- roboty drogowe na poboczu, stosy drewna, ambony myśliwskie i przyczepy rolnicze
 
 ## Błędy i pomysły
 
@@ -84,6 +87,8 @@ A BeamNG.drive map inspired by the Polish countryside: a two-lane national road,
 - traffic and parked cars (using the game's built-in traffic)
 - a custom map on the M key with villages, stations and chargers
 - Polish-style road signs
+- 6 working speed cameras and 2 average-speed zones
+- roadside fruit stands, snack bars, adverts and roadworks
 
 ## Installation
 
@@ -100,13 +105,13 @@ To update, replace the old file with the new one.
 - AI traffic does not pull into petrol stations.
 - Not tested with other traffic mods.
 
-## Changes in 4.1
+## Changes in 4.2
 
-- wider roundabout and approaches in Krzemianowo, now suitable for articulated trucks
-- grass no longer grows through roads, pavements, squares and driveways
-- missing pieces of asphalt, pavement and fencing filled in
-- access to the apartment blocks and church in Krzemianowo
-- fixed petrol station entrances, signs, street lights and lines on overtaking sections
+- 6 speed cameras in villages, each facing one direction with a warning sign ahead
+- 2 average-speed zones (90 km/h limit), working both ways and showing your average speed
+- countdown posts before level crossings
+- fruit stands, roadside snack bars, advertising trailers and banners
+- roadside roadworks, log stacks, hunting towers and farm trailers
 
 ## Bugs and ideas
 
