@@ -14,6 +14,7 @@ Mapa do BeamNG.drive inspirowana polską wsią: droga krajowa, małe miejscowoś
 | ![Pas do wyprzedzania](zrzuty/03_krajowka_wyprzedzanie.jpg) | ![Krzemianowo nocą](zrzuty/09_noc_krzemianowo.jpg) |
 | ![Rondo w Krzemianowie](zrzuty/11_krzemianowo_rondo.jpg) | ![Aleja dębów](zrzuty/01_krajowka_aleja_debow.jpg) |
 | ![Fotoradar przy wjeździe do wsi](zrzuty/12_fotoradar.jpg) | ![Odcinkowy pomiar prędkości](zrzuty/13_odcinkowy_pomiar.jpg) |
+| ![Nawigacja na ekranie w aucie](zrzuty/14_nawigacja.jpg) | ![Zielona tablica z odległościami](zrzuty/15_tablica.jpg) |
 
 ## Co jest na mapie
 
@@ -31,6 +32,7 @@ Mapa do BeamNG.drive inspirowana polską wsią: droga krajowa, małe miejscowoś
 - mapa pod klawiszem M z nazwami wsi, stacjami i ładowarkami
 - oznakowanie w polskim stylu
 - 6 działających fotoradarów i 2 odcinkowe pomiary prędkości
+- nawigacja na ekranach w autach, które ją mają
 - przydrożne stragany, bary, reklamy i roboty drogowe
 
 ## Instalacja
@@ -48,13 +50,15 @@ Aktualizacja: podmień stary plik na nowy.
 - Auta sterowane przez grę nie zjeżdżają na stacje.
 - Mapa nie była sprawdzana z innymi modami ruchu drogowego.
 
-## Zmiany w wersji 4.2
+## Zmiany w wersji 4.3
 
-- 6 fotoradarów we wsiach, każdy łapie w jednym kierunku i ma wcześniej znak ostrzegawczy
-- 2 odcinkowe pomiary prędkości (limit 90), działają w obie strony i pokazują średnią prędkość
-- słupki ostrzegawcze przed przejazdami kolejowymi
-- stragany z owocami, przydrożne bary, przyczepy i banery reklamowe
-- roboty drogowe na poboczu, stosy drewna, ambony myśliwskie i przyczepy rolnicze
+- ostra nawigacja na ekranach w autach, z małym wycinkiem mapy wokół samochodu
+- uporządkowana lista miejsc na dużej mapie: wsie i stacje po kolei według kilometrów
+- słupki kilometrowe wzdłuż całej krajówki i więcej znaków z numerem 99
+- zielone tablice z odległościami i duże tablice przed rondem
+- znaki, słupki i bariery odbijają światło reflektorów w nocy
+- latarnie przy przejściach dla pieszych i migające światła przy robotach drogowych
+- poprawione linie ciągłe i zakazy wyprzedzania
 
 ## Błędy i pomysły
 
@@ -88,6 +92,7 @@ A BeamNG.drive map inspired by the Polish countryside: a two-lane national road,
 - a custom map on the M key with villages, stations and chargers
 - Polish-style road signs
 - 6 working speed cameras and 2 average-speed zones
+- navigation on in-car screens, in cars that have one
 - roadside fruit stands, snack bars, adverts and roadworks
 
 ## Installation
@@ -105,13 +110,15 @@ To update, replace the old file with the new one.
 - AI traffic does not pull into petrol stations.
 - Not tested with other traffic mods.
 
-## Changes in 4.2
+## Changes in 4.3
 
-- 6 speed cameras in villages, each facing one direction with a warning sign ahead
-- 2 average-speed zones (90 km/h limit), working both ways and showing your average speed
-- countdown posts before level crossings
-- fruit stands, roadside snack bars, advertising trailers and banners
-- roadside roadworks, log stacks, hunting towers and farm trailers
+- sharp navigation on in-car screens, showing the area around your car
+- tidy place list on the big map: villages and stations ordered by kilometre
+- kilometre posts along the whole national road and more road 99 signs
+- green distance boards and large direction boards before the roundabout
+- signs, posts and guardrails reflect headlights at night
+- street lamps at pedestrian crossings and flashing lights at roadworks
+- corrected solid lines and no-overtaking signs
 
 ## Bugs and ideas
 
